@@ -13,7 +13,7 @@ The project uses the following CSV files containing flight data:
 ## Setup Instructions
 1. Ensure you have Power BI Desktop installed on your machine.
 2. Open `Flight Status Dashboard.csv` in Power BI Desktop.
-3. 
+
 ## Usage
 - **Filters**: Use slicers to filter by date range, airline, airport, or cancellation reason.
 - **Visualizations**:
@@ -34,10 +34,10 @@ The project uses the following CSV files containing flight data:
 - Basic knowledge of Power BI for building the dashboard.
 
 ## Data Model
-![Data Model](data_model.png)
+![Data Model](Data_model.png)
 
 ## Visualizations
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Insights
 This dashboard can reveal insights such as peak delay periods, most affected airlines, and common cancellation causes, aiding in operational improvements for airlines and better planning for travelers.
